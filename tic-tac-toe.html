@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="tic-tac-toe.css"> 
+        
+        <title>Tic-Tac-Toe</title>
+    </head>
+    
+    <body>
+        <div class="msg hide">
+            <P id="win">Winner</P>
+            <button id="new-btn" >New Game</button>
+            
+        </div>
+        <main>
+        <h1>Tic-Tac-Toe</h1>
+       <div id="mode-select">
+                <button id="friend-mode">Play with Friend</button>
+                <button id="ai-mode">Play with AI</button>
+            </div>
+
+        <div class="total">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset">Reset Game</button>
+        <audio id="click-sound" src="click.mp3"></audio>
+        <audio id="win-sound" src="winning.mp3"></audio>
+        <audio id="draw-sound" src="drawSound.mp3"></audio>
+        </main>
+        <script src="tic-tac-toe.js"></script>
+
+       
+       
+    </body>
+</html>
